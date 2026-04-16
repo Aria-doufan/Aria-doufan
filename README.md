@@ -1,16 +1,13 @@
-## Hi there 👋
+### 📚 关于我
+---
+* 🏫 AI 硕士在读生
+* 💻 技术方向：深度学习算法 (Transformer、神经算子)、Python后端 (FastAPI)、agent开发
+* 📖 正在学习：LLM 底层基础设施 (RAG系统)、AI Agent 生态 (MCP、RAGG)、大模型算法开发
 
-<!--
-**Aria-doufan/Aria-doufan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📬 联系我
+---
+* 📧 邮箱：[18752099644@163.com]
+* 🐧 QQ/微信：[1552992250]
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+⭐ 慎独|静心
